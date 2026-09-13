@@ -1,0 +1,58 @@
+import type { RiasecCode, RiasecDimensionDetail } from '../types';
+
+export const RIASEC_PROFILES: Record<RiasecCode, RiasecDimensionDetail> = {
+  R: {
+    code: 'R',
+    name: 'Realista (Doers)',
+    tagline: 'Acción, tecnología tangible y soluciones prácticas',
+    description: 'Prefieres trabajar con objetos, herramientas, máquinas, plantas o animales. Tienes alta capacidad para la lógica mecánica, la robótica, la infraestructura digital y la resolución de problemas físicos.',
+    traits: ['Práctico', 'Orientado a la acción', 'Metódico', 'Hábil con tecnología', 'Concreto'],
+    color: '#f43f5e',
+    badgeBg: 'bg-rose-500/10 text-rose-400 border-rose-500/20',
+  },
+  I: {
+    code: 'I',
+    name: 'Investigativo (Thinkers)',
+    tagline: 'Análisis profundo, datos y descubrimiento científico',
+    description: 'Te motiva comprender cómo funcionan las cosas a nivel abstracto y analítico. Te apasiona investigar, resolver enigmas complejos, analizar grandes volúmenes de datos y desarrollar modelos científicos o algoritmos.',
+    traits: ['Analítico', 'Curioso', 'Lógico', 'Independiente', 'Riguroso'],
+    color: '#06b6d4',
+    badgeBg: 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20',
+  },
+  A: {
+    code: 'A',
+    name: 'Artístico (Creators)',
+    tagline: 'Innovación visual, expresión y diseño intuitivo',
+    description: 'Valoras la autoexpresión, la innovación estética y la originalidad. Prosperas en entornos poco estructurados donde puedes diseñar experiencias interactivas, arte digital, branding y narrativa transmedia.',
+    traits: ['Creativo', 'Intuitivo', 'Expresivo', 'Original', 'Innovador'],
+    color: '#a855f7',
+    badgeBg: 'bg-purple-500/10 text-purple-400 border-purple-500/20',
+  },
+  S: {
+    code: 'S',
+    name: 'Social (Helpers)',
+    tagline: 'Empatía, enseñanza y desarrollo humano',
+    description: 'Tu motor principal es guiar, educar, orientar y colaborar con otros. Destacas en inteligencia emocional, mentoría, resolución de conflictos y creación de comunidades con impacto positivo.',
+    traits: ['Empático', 'Colaborativo', 'Comunicativo', 'Orientador', 'Altruista'],
+    color: '#10b981',
+    badgeBg: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+  },
+  E: {
+    code: 'E',
+    name: 'Emprendedor (Persuaders)',
+    tagline: 'Liderazgo, visión estratégica y crecimiento de negocios',
+    description: 'Te apasiona asumir riesgos calculados, dirigir proyectos, influir en la toma de decisiones y construir modelos de negocio. Tienes mentalidad de crecimiento, ambición y capacidad de negociación.',
+    traits: ['Líder', 'Persuasivo', 'Ambicioso', 'Estratégico', 'Proactivo'],
+    color: '#f59e0b',
+    badgeBg: 'bg-amber-500/10 text-amber-400 border-amber-500/20',
+  },
+  C: {
+    code: 'C',
+    name: 'Convencional (Organizers)',
+    tagline: 'Estructura, optimización de procesos y rigor analítico',
+    description: 'Sobresales organizando datos, gestionando presupuestos, asegurando el cumplimiento normativo y creando sistemas eficientes. Valoras el orden, la precisión, el detalle y la previsibilidad.',
+    traits: ['Organizado', 'Detallista', 'Sistemático', 'Preciso', 'Confiable'],
+    color: '#3b82f6',
+    badgeBg: 'bg-blue-500/10 text-blue-400 border-blue-500/20',
+  },
+};
